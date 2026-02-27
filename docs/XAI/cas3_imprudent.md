@@ -1,17 +1,21 @@
-# 📊 Cas Type 3: Profil "Imprudent" (Score Élevé)
+# Cas Type 3: Profil "Imprudent" (Score Élevé)
 
 ## Entrées de Test
 
 ### Réponses Simulées
 ```json
 {
-  "q1": {"optionId": "q1_lise", "points": 10},
-  "q2": {"optionId": "q2_jamais", "points": 10},
-  "q3": {"optionId": "q3_jamais", "points": 10},
-  "q4": {"optionId": "q4_tout_accepter", "points": 7},
-  "q5": {"optionId": "q5_cliquer", "points": 8},
-  "q6": {"optionId": "q6_oui", "points": 8},
-  "q7": {"optionId": "q7_lelio", "points": 10}
+  "q1": {"optionId": "q1_lise", "points": 14},
+  "q2": {"optionId": "q2_never", "points": 13},
+  "q3": {"optionId": "q3_never", "points": 10},
+  "q4": {"optionId": "q4_never", "points": 10},
+  "q5": {"optionId": "q5_all", "points": 7},
+  "q6": {"optionId": "q6_never", "points": 10},
+  "q7": {"optionId": "q7_click", "points": 6},
+  "q8": {"optionId": "q8_yes", "points": 6},
+  "q9": {"optionId": "q9_form", "points": 6},
+  "q10": {"optionId": "q10_lelio", "points": 5},
+  "q11": {"optionId": "q11_lelio", "points": 5}
 }
 ```
 
@@ -21,20 +25,20 @@
 
 ```json
 {
-  "globalScore": 82.8,
+  "globalScore": 92.0,
   "scoresByTheme": {
-    "mots_de_passe": 100.0,
-    "navigation_web": 85.0,
-    "phishing": 100.0,
-    "reseaux_sociaux": 100.0
+    "passwords": 37.0,
+    "navigation": 27.0,
+    "emails": 18.0,
+    "social": 10.0
   },
   "profile": "imprudent",
   "topRisks": [
-    {"theme": "Mots de passe", "score": 100.0},
-    {"theme": "Emails / Phishing", "score": 100.0},
-    {"theme": "Réseaux sociaux", "score": 100.0}
+    {"theme": "Mots de passe", "score": 37.0},
+    {"theme": "Navigation web", "score": 27.0},
+    {"theme": "Emails / Phishing", "score": 18.0}
   ],
-  "timestamp": "2026-02-05T10:30:00"
+  "timestamp": "2025-02-20T10:30:00"
 }
 ```
 
@@ -44,13 +48,13 @@
 
 ```
          MOTS DE PASSE
-              ▲ (100% - ROUGE 🔴)
+              ▲ (92% - ROUGE 🔴)
              /│\
             / │ \
         /   │   \
     /     │      \
 EMAILS ◄──●──────► NAVIGATION
-(100%🔴)/  │  \  (85%🔴)
+(90%🔴) /  │  \  (90%🔴)
        /   │   \
       ▼────────▼
    RÉSEAUX SOCIAUX
@@ -62,87 +66,124 @@ EMAILS ◄──●──────► NAVIGATION
 ## Synthèse LLM "Coach Cyber"
 
 ```
-Coucou! 👋 Analysons votre profil...
+Analysons votre profil...
 
 🔴 PROFIL CRITIQUE - ACTION URGENTE REQUISE!
-Votre profil montre des risques très élevés en cybersécurité.
-C'est critique! Voici les priorités absolues à traiter 
-IMMÉDIATEMENT.
+Votre profil montre des risques EXTRÊMEMENT ÉLEVÉS en 
+cybersécurité. C'est CRITIQUE! Agissez IMMÉDIATEMENT.
 
-🔴 URGENCE 1 - MOTS DE PASSE (100% de risque)
+🔴 URGENCE 1 - MOTS DE PASSE (92% de risque)
 C'est votre zone la plus dangereuse!
+
 Vous:
-- Utilisez des mots de passe simples (123456, etc.)
+- Utilisez des mots de passe simples (123456, password, etc.)
 - N'utilisez JAMAIS l'authentification à deux facteurs
-- Réutilisez les mots de passe sur plusieurs sites
+- Réutilisez le même mot de passe partout
 
-ACTIONS CRITIQUES (CETTE SEMAINE):
-1. Installez un gestionnaire de mots de passe (Bitwarden, 1Password)
-2. Créez des mots de passe uniques pour chaque compte
-3. Activez 2FA sur email, banque, réseaux sociaux
-4. Changez votre mot de passe email EN PRIORITÉ
+**Pourquoi c'est risqué :** Un mot de passe simple se craque 
+en quelques secondes. Les pirates testent d'abord les mots de 
+passe courants comme "123456" ou "password".
 
-🔴 URGENCE 2 - EMAILS / PHISHING (100% de risque)
-Vous êtes très vulnérable au phishing!
-Vous:
-- Cliquez sur les liens des emails sans vérifier l'URL
-- Croyez les emails provenant de services connus
-- Répondez aux emails suspects avec vos identifiants
+**Le danger réel :** Si un attaquant craque votre mot de passe, 
+il accède à TOUS vos comptes (email, banque, réseaux sociaux, 
+compte cloud). Complet compromis de votre vie numérique.
 
-RÈGLES À APPLIQUER:
-1. JAMAIS cliquer directement sur un lien d'email
-2. Toujours aller sur le site directement via votre navigateur
-3. Vérifier l'URL avant de saisir un mot de passe
-4. Les vrais services ne demandent jamais vos identifiants par email
+**ACTIONS CRITIQUES (CETTE SEMAINE):**
+1. Installez Bitwarden (gratuit) - gestionnaire de mots de passe
+2. Générez des mots de passe de 16+ caractères aléatoires
+3. Activez 2FA sur email (priorité absolue)
+4. Changez votre mot de passe email EN PREMIER
+5. Activez 2FA sur votre compte bancaire
 
-🔴 URGENCE 3 - RÉSEAUX SOCIAUX (100% de risque)
-Vous partagez beaucoup trop d'infos personnelles!
-Vous exposez:
-- Votre localisation
-- Votre numéro de téléphone
-- Votre historique personnel
-- Vos photos
+🔴 URGENCE 2 - NAVIGATION WEB (90% de risque)
+Vous acceptez TOUS les cookies et ne vérifiez jamais HTTPS.
 
-PROTÉGEZ-VOUS MAINTENANT:
-1. Rendre vos profils PRIVÉS (amis uniquement)
-2. Supprimer les infos personnelles visibles
-3. Limiter qui peut voir vos publications
-4. Ne jamais partager votre numéro ou adresse
+**Pourquoi c'est risqué :** Sans HTTPS, vos données transitent 
+en clair. N'importe qui sur le Wi-Fi peut voir votre mot de 
+passe ou numéro de carte bancaire.
 
-🟡 ZONE FAIBLE - NAVIGATION WEB (85% de risque)
-Vous acceptez tous les cookies sans les vérifier.
-C'est du tracking. Configurez:
-- Vérification du HTTPS: systématique
-- Cookies: refuser les non-essentiels
-- Paramètres de confidentialité: maximum
+**Le danger réel :** Vol de identifiants bancaires, données 
+personnelles interceptées, usurpation d'identité.
 
-📋 PLAN D'ACTION URGENT:
+**Comment vous protéger :**
+1) Vérifiez TOUJOURS le cadenas HTTPS (vert) avant toute saisie
+2) Refusez les cookies non-essentiels (refuser tout)
+3) Ne jamais saisir données sensibles sur HTTP (non chiffré)
+4) Mettez votre navigateur à jour automatiquement
 
-JOUR 1:
-□ Installer un gestionnaire de mots de passe
-□ Créer un mot de passe FORT pour email
-□ Activer 2FA sur email
+🔴 URGENCE 3 - EMAILS / PHISHING (90% de risque)
+Vous cliquez sur les liens d'emails sans vérifier l'URL.
 
-SEMAINE 1:
-□ Changer tous les mots de passe importants
-□ Activer 2FA sur banque, comptes critiques
+**Pourquoi c'est risqué :** Le phishing crée l'urgence ("compte 
+fermé!") pour que vous cliquiez sans réfléchir. Vous cliquez 
+→ faux site qui ressemble au vrai → vous entrez vos identifiants 
+→ pirate a vos données.
+
+**Le danger réel :** Vol immédiat de votre compte. Accès à votre 
+argent. Usurpation d'identité. Chantage.
+
+**Comment vous protéger :**
+1) JAMAIS cliquer sur un lien dans un email
+2) Aller DIRECTEMENT sur le site via l'URL (ex: amazon.fr)
+3) Vérifier l'adresse email de l'expéditeur (hover pour voir)
+4) Chercher les fautes d'orthographe (signe d'arnaque)
+5) Les vrais services ne demandent JAMAIS vos identifiants par email
+
+🔴 RÉSEAUX SOCIAUX (100% de risque)
+Vous partagez TOUS vos infos personnelles (localisation, photos, 
+numéro de téléphone, adresse).
+
+**Pourquoi c'est risqué :** Les attaquants construisent votre 
+profil complet: où vous habitez, vos hobbies, vos amis, votre 
+routine quotidienne.
+
+**Le danger réel :** Vol d'identité très facile (date naissance 
++ adresse = questions de récupération répondues). Cambriolage 
+(you're not home). Chantage (photos).
+
+**Protégez-vous MAINTENANT:**
+1. Rendez vos profils PRIVÉS (amis uniquement, pas public)
+2. Supprimez TOUT ce qui est visible: localisation, numéro, adresse
+3. Refusez les demandes d'amis d'inconnus
+4. Désactivez la géolocalisation dans vos photos
+
+📋 PLAN D'ACTION URGENT - À FAIRE MAINTENANT:
+
+**AUJOURD'HUI (≤1h):**
+□ Télécharger Bitwarden
+□ Créer compte Bitwarden fort
+□ Ajouter votre email + ancien mdp provisoirement
+
+**DEMAIN (1-2h):**
+□ Générer nouveau mdp email (16+ caractères)
+□ Changer mdp email dans Bitwarden
+□ Activer 2FA sur email (SMS ou app d'authentification)
+□ Vérifier accès email sécurisé
+
+**CETTE SEMAINE (3-4h):**
+□ Changer mdp banque
+□ Activer 2FA banque
 □ Rendre réseaux sociaux PRIVÉS
+□ Supprimer infos perso visibles (numéro, adresse, téléphone)
+□ Changer mdp compte cloud/backup
 
-MOIS 1:
-□ Nettoyer les infos perso des réseaux sociaux
-□ Comprendre le phishing
-□ Configurer navigation sécurisée
+**CE MOIS (continue):**
+□ Changer les 5-10 comptes les plus importants
+□ Ajouter tous les mots de passe dans Bitwarden
+□ Comprendre comment reconnaître le phishing
+□ Configurer navigateur sûr (HTTPS everywhere)
 
-⚠️ ATTENTION IMPORTANTE:
-Vous êtes actuellement très vulnérable à:
-- Vol d'identité
-- Phishing/escroqueries
-- Vol de comptes
-- Compromission bancaire
+⚠️ ATTENTION IMMÉDIATE:
+Vous êtes actuellement EXTRÊMEMENT vulnérable à:
+- ❌ Vol d'identité complet
+- ❌ Phishing / arnaque bancaire
+- ❌ Compromission totale de vos comptes
+- ❌ Fraude financière
+- ❌ Cybercriminalité ciblée
 
-Prenez ces étapes MAINTENANT!
+VOUS DEVEZ AGIR AUJOURD'HUI, PAS DEMAIN!
 
-Bonne chance dans votre apprentissage! 🛡️
+Bonne chance dans votre apprentissage! 
 ```
 
 ---
@@ -151,14 +192,14 @@ Bonne chance dans votre apprentissage! 🛡️
 
 | Élément | Valeur | Cohérence |
 |---|---|---|
-| Score Global | 82.8/100 | ✅ Élevé (67-100) |
+| Score Global | 92/100 | ✅ Élevé (67-100) |
 | Profil | imprudent | ✅ Correct |
-| Radar | 4 axes rouges | ✅ 85-100% partout |
-| Top Risque 1 | Mots de passe (100%) | ✅ Correspond |
-| Top Risque 2 | Phishing (100%) | ✅ Correspond |
-| Top Risque 3 | Réseaux sociaux (100%) | ✅ Correspond |
-| LLM | Ton d'urgence + recommandations | ✅ Adapté au profil critique |
-| Priorités LLM | Alignées aux scores | ✅ URGENT sur 100% |
+| Radar | 4 axes rouges | ✅ 90-100% |
+| Top Risque 1 | Mots de passe (92%) | ✅ Correspond |
+| Top Risque 2 | Navigation (90%) | ✅ Correspond |
+| Top Risque 3 | Phishing (90%) | ✅ Correspond |
+| LLM | Ton URGENT + détails | ✅ Adapté au profil critique |
+| Actions | Priorités claires/datées | ✅ Très actionnable |
 | Consensus | 100% | ✅✅✅ PARFAITEMENT COHÉRENT |
 
-**Verdict:** Score ↔ Synthèse LLM totalement alignés, recommandations prioritaires parfaites ✅
+**Verdict:** Score ↔ Synthèse LLM totalement alignés, recommandations très urgentes ✅

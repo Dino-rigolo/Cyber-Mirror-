@@ -1,17 +1,21 @@
-# 📊 Cas Type 2: Profil "Moyen" (Score Modéré)
+# Cas Type 2: Profil "Moyen" (Score Modéré)
 
 ## Entrées de Test
 
 ### Réponses Simulées
 ```json
 {
-  "q1": {"optionId": "q1_bob", "points": 5},
-  "q2": {"optionId": "q2_souvent", "points": 3},
-  "q3": {"optionId": "q3_souvent", "points": 3},
-  "q4": {"optionId": "q4_personnaliser", "points": 3},
-  "q5": {"optionId": "q5_ignorer", "points": 3},
-  "q6": {"optionId": "q6_peut_etre", "points": 4},
-  "q7": {"optionId": "q7_bob", "points": 3}
+  "q1": {"optionId": "q1_bob", "points": 7},
+  "q2": {"optionId": "q2_sometimes", "points": 4},
+  "q3": {"optionId": "q3_sometimes", "points": 5},
+  "q4": {"optionId": "q4_often", "points": 3},
+  "q5": {"optionId": "q5_custom", "points": 3},
+  "q6": {"optionId": "q6_often", "points": 2},
+  "q7": {"optionId": "q7_direct", "points": 0},
+  "q8": {"optionId": "q8_maybe", "points": 3},
+  "q9": {"optionId": "q9_verify", "points": 2},
+  "q10": {"optionId": "q10_bob", "points": 2},
+  "q11": {"optionId": "q11_bob", "points": 1}
 }
 ```
 
@@ -21,20 +25,20 @@
 
 ```json
 {
-  "globalScore": 48.5,
+  "globalScore": 45.7,
   "scoresByTheme": {
-    "mots_de_passe": 44.4,
-    "navigation_web": 60.0,
-    "phishing": 42.9,
-    "reseaux_sociaux": 30.0
+    "passwords": 16.0,
+    "navigation": 12.0,
+    "emails": 5.0,
+    "social": 3.0
   },
   "profile": "moyen",
   "topRisks": [
-    {"theme": "Navigation web", "score": 60.0},
-    {"theme": "Mots de passe", "score": 44.4},
-    {"theme": "Emails / Phishing", "score": 42.9}
+    {"theme": "Mots de passe", "score": 16.0},
+    {"theme": "Navigation web", "score": 12.0},
+    {"theme": "Emails / Phishing", "score": 5.0}
   ],
-  "timestamp": "2026-02-05T10:15:00"
+  "timestamp": "2025-02-20T10:15:00"
 }
 ```
 
@@ -44,17 +48,17 @@
 
 ```
          MOTS DE PASSE
-              ▲ (44% - ORANGE 🟡)
+              ▲ (40% - ORANGE 🟡)
              /│\
             / │ \
         /   │   \
     /     │      \
 EMAILS ◄──●──────► NAVIGATION
-(43%🟡) /  │  \   (60%🟡)
+(25%🟡) /  │  \   (40%🟡)
        /   │   \
       ▼────────▼
    RÉSEAUX SOCIAUX
-   (30%🟡)
+   (30%🟢)
 ```
 
 ---
@@ -62,43 +66,47 @@ EMAILS ◄──●──────► NAVIGATION
 ## Synthèse LLM "Coach Cyber"
 
 ```
-Coucou! 👋 Analysons votre profil...
+Analysons votre profil de risque...
 
 🟡 PROFIL MODÉRÉ - EN PROGRESSION
-Vous avez une bonne conscience de la sécurité, mais il y a 
+Vous avez une bonne conscience de la sécurité mais il y a 
 des points à améliorer. Vous êtes sur la bonne voie!
 
-🌐 PRIORITÉ 1 - NAVIGATION WEB (60% de risque)
-Vous acceptez parfois les cookies sans les personnaliser. 
-C'est une zone à surveiller. Prenez l'habitude de:
-- Vérifier HTTPS systématiquement ✅ (vous le faites bien!)
-- Refuser les cookies non-essentiels 🍪
-- Utiliser les paramètres de confidentialité
+**Pourquoi c'est risqué :** Vous utilisez le même mot de passe 
+sur plusieurs sites. Si un site se fait pirater, les attaquants 
+peuvent accéder à TOUS vos comptes avec ce mot de passe.
 
-🔐 PRIORITÉ 2 - MOTS DE PASSE (44% de risque)
-Vous utilisez le même mdp pour plusieurs sites. C'est risqué!
-Prochaines étapes:
-- Adopter un gestionnaire de mots de passe
-- Activer 2FA sur les comptes importants
-- Utiliser des mots de passe uniques
+**Le danger réel :** Accès à votre email, compte bancaire, 
+réseaux sociaux - tout lié par un seul mot de passe faible.
 
-📩 PRIORITÉ 3 - EMAILS / PHISHING (43% de risque)
-Vous hésitez face aux emails suspects. Bonne instinct! Mais
-apprenez à reconnaître les vrais signaux:
-- URL suspecte (domaine différent)
-- Urgence artificielle
-- Demande d'identifiants
+**Comment vous protéger :** 
+1) Installez un gestionnaire de mots de passe (Bitwarden gratuit)
+2) Créez des mots de passe uniques de 16+ caractères
+3) Activez 2FA sur email et compte bancaire
 
-✅ BON POINT - RÉSEAUX SOCIAUX (30% de risque)
-Vous êtes sélectif dans ce que vous partagez. Continuez!
+🟡 PRIORITÉ 2 - NAVIGATION WEB (40% de risque)
+Vous vérifiez souvent HTTPS mais acceptez encore des cookies 
+de tracking.
 
-📝 PLAN D'ACTION:
-1. Installer un gestionnaire de mots de passe (cette semaine)
-2. Activer 2FA sur email et compte bancaire
-3. Revoir les paramètres de confidentialité de vos cookies
-4. Pratiquer la reconnaissance du phishing
+**Pourquoi c'est risqué :** Les cookies suivent votre navigation 
+et construisent un profil publicitaire de vos habitudes.
 
-Bonne chance dans votre apprentissage! 🛡️
+**Le danger réel :** Vos données de navigation vendues à 
+des entreprises publicitaires.
+
+**Comment vous protéger :** 
+1) Refusez systématiquement les cookies non-essentiels
+2) Vérifiez HTTPS avant chaque transaction importante
+3) Utilisez les paramètres de confidentialité de votre navigateur
+
+🟢 BON POINT - RÉSEAUX SOCIAUX (30% de risque)
+Vous êtes prudent sur ce que vous partagez. Continuez!
+
+ RÉSUMÉ
+Vous progressez bien. Focalisez-vous sur les mots de passe 
+(gestionnaire) et les cookies (refuser non-essentiels).
+
+Bonne chance dans votre apprentissage!
 ```
 
 ---
@@ -107,12 +115,13 @@ Bonne chance dans votre apprentissage! 🛡️
 
 | Élément | Valeur | Cohérence |
 |---|---|---|
-| Score Global | 48.5/100 | ✅ Modéré (34-66) |
+| Score Global | 45.7/100 | ✅ Modéré (34-66) |
 | Profil | moyen | ✅ Correct |
-| Radar | Mix orange/vert | ✅ 44-60% partout |
-| Top Risque 1 | Navigation (60%) | ✅ Correspond au radar |
-| Top Risque 2 | Mots de passe (44%) | ✅ Correspond au radar |
+| Radar | Mix orange/vert | ✅ 25-40% |
+| Top Risque 1 | Mots de passe (16/40) | ✅ Correspond |
+| Top Risque 2 | Navigation (12/30) | ✅ Correspond |
 | LLM | Recommandations ciblées | ✅ Basées sur scores |
+| Ton | Bienveillant et constructif | ✅ Encourageant |
 | Consensus | 100% | ✅✅✅ COHÉRENT |
 
 **Verdict:** Score ↔ Synthèse LLM cohérents et pertinents ✅

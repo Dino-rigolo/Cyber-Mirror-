@@ -12,7 +12,7 @@
 
 1. **Clonez le dépôt**
    ```bash
-   git clone <repo-url>
+   git clone https://github.com/Dino-rigolo/Cyber-Mirror-.git
    cd cyber-mirror
    ```
 
