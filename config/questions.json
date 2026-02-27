@@ -1,0 +1,437 @@
+{
+  "metadata": {
+    "version": "2.0",
+    "title": "Cyber Mirror - Grille de Scoring Complète",
+    "totalQuestions": 11,
+    "description": "11 questions réparties sur 4 thématiques avec pondérations (40/30/20/10)"
+  },
+  "questions": [
+    {
+      "id": 1,
+      "theme": "passwords",
+      "format": "profile",
+      "title": "",
+      "description": "Quel personnage correspond le mieux à votre gestion des mots de passe ?",
+      "maxPoints": 14,
+      "answers": [
+        {
+          "id": "q1_simone",
+          "label": "SIMONE",
+          "description": "1 mot de passe unique + authentification double",
+          "points": 0,
+          "profile": "simone"
+        },
+        {
+          "id": "q1_bob",
+          "label": "BOB",
+          "description": "Même mot de passe pour 3 à 5 sites",
+          "points": 7,
+          "profile": "bob"
+        },
+        {
+          "id": "q1_lise",
+          "label": "LISE",
+          "description": "Mot de passe simple utilisé partout",
+          "points": 14,
+          "profile": "lise"
+        },
+        {
+          "id": "q1_lelio",
+          "label": "LÉLIO",
+          "description": "Gestionnaire de mots de passe + authentification double",
+          "points": 0,
+          "profile": "lelio"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "theme": "passwords",
+      "format": "slider",
+      "title": "",
+      "description": "À quelle fréquence changez-vous de mot de passe?",
+      "maxPoints": 13,
+      "answers": [
+        {
+          "id": "q2_never",
+          "label": "Jamais",
+          "points": 13
+        },
+        {
+          "id": "q2_rarely",
+          "label": "Rarement",
+          "points": 9
+        },
+        {
+          "id": "q2_often",
+          "label": "Souvent",
+          "points": 4
+        },
+        {
+          "id": "q2_regular",
+          "label": "Très régulièrement",
+          "points": 0
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "theme": "passwords",
+      "format": "slider",
+      "title": "",
+      "description": "Utilisez-vous un gestionnaire de mots de passe?",
+      "maxPoints": 13,
+      "answers": [
+        {
+          "id": "q3_never",
+          "label": "Jamais",
+          "points": 10
+        },
+        {
+          "id": "q3_sometimes",
+          "label": "Parfois",
+          "points": 5
+        },
+        {
+          "id": "q3_often",
+          "label": "Souvent",
+          "points": 3
+        },
+        {
+          "id": "q3_always",
+          "label": "Toujours",
+          "points": 0
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "theme": "navigation",
+      "format": "slider",
+      "title": "",
+      "description": "À quelle fréquence vérifiez-vous le cadenas HTTPS?",
+      "maxPoints": 10,
+      "answers": [
+        {
+          "id": "q4_never",
+          "label": "Jamais",
+          "points": 10
+        },
+        {
+          "id": "q4_rarely",
+          "label": "Rarement",
+          "points": 7
+        },
+        {
+          "id": "q4_often",
+          "label": "Souvent",
+          "points": 3
+        },
+        {
+          "id": "q4_always",
+          "label": "Toujours",
+          "points": 0
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "theme": "navigation",
+      "format": "slider",
+      "title": "",
+      "description": "Comment gérez-vous les cookies lors de la navigation?",
+      "maxPoints": 10,
+      "answers": [
+        {
+          "id": "q5_all",
+          "label": "Tout accepter",
+          "points": 7
+        },
+        {
+          "id": "q5_necessary",
+          "label": "Nécessaires",
+          "points": 2
+        },
+        {
+          "id": "q5_custom",
+          "label": "Personnaliser",
+          "points": 3
+        },
+        {
+          "id": "q5_refuse",
+          "label": "Refuser tous",
+          "points": 0
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "theme": "navigation",
+      "format": "slider",
+      "title": "",
+      "description": "À quelle fréquence mettez-vous à jour votre navigateur?",
+      "maxPoints": 10,
+      "answers": [
+        {
+          "id": "q6_never",
+          "label": "Jamais",
+          "points": 10
+        },
+        {
+          "id": "q6_rarely",
+          "label": "Rarement",
+          "points": 6
+        },
+        {
+          "id": "q6_often",
+          "label": "Souvent",
+          "points": 2
+        },
+        {
+          "id": "q6_auto",
+          "label": "Automatiquement",
+          "points": 0
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "theme": "emails",
+      "format": "scenario",
+      "title": "",
+      "description": "Activité suspecte - Vérification requise",
+      "senderEmail": "support@account-amazon-security.com",
+      "scenarioMessage": "Bonjour,\n\nNous avons détecté une activité inhabituelle sur votre compte Amazon. Par mesure de sécurité, nous avons temporairement restreint certaines fonctionnalités.\n\nAfin de rétablir l'accès complet à votre compte, veuillez confirmer votre identité via le lien sécurisé ci-dessous.\n\n⚠️ URGENT: Cette vérification doit être effectuée dans un délai de 24 heures, sans quoi votre compte pourra être suspendu.\n\n→ Vérifier mon compte\nhttps://amazon.fr.account-verification.security-check.com/login\n\nMerci de votre compréhension.\nService Sécurité Amazon",
+      "maxPoints": 7,
+      "answers": [
+        {
+          "id": "q7_click",
+          "label": "A) Cliquez sur le lien et confirmez vos identifiants",
+          "points": 6
+        },
+        {
+          "id": "q7_direct",
+          "label": "B) Allez sur amazon.fr directement",
+          "points": 0,
+          "correct": true
+        },
+        {
+          "id": "q7_reply",
+          "label": "C) Répondez avec vos identifiants",
+          "points": 7
+        },
+        {
+          "id": "q7_ignore",
+          "label": "D) Vous ignorez l'email",
+          "points": 2
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "theme": "emails",
+      "format": "scenario",
+      "title": "",
+      "description": "Cet email est-il fiable?",
+      "subject": "Gagnez une carte cadeau FNAC!",
+      "senderEmail": "promo@fnac-club-privileges.com",
+      "scenarioMessage": "Bonjour,\n\nSuite à votre participation récente à notre enquête de satisfaction 2026,\nvotre adresse email a été sélectionnée pour recevoir une carte cadeau\nd'une valeur de 50€.\n\nRéférence : CLP-84729\n\nPour activer votre récompense, merci de confirmer votre participation\nvia le lien sécurisé ci-dessous :\n\n→ Activer ma carte cadeau\n\nhttps://fnac-club-privileges.com/claim?id=84729\n\nAttention : cette offre est valable jusqu'au 19 février 2026 à 23h59.\n\nPassé ce délai, la récompense sera automatiquement réattribuée.\n\nMerci pour votre fidélité.\n\nService Programme Client\n© 2026 Club Privilèges",
+      "maxPoints": 7,
+      "answers": [
+        {
+          "id": "q8_phishing",
+          "label": "A) Non, c'est du phishing",
+          "points": 0,
+          "correct": true
+        },
+        {
+          "id": "q8_maybe",
+          "label": "B) Peut-être, je vérifierai avant de cliquer",
+          "points": 3
+        },
+        {
+          "id": "q8_yes",
+          "label": "C) Oui, c'est un email officiel de FNAC",
+          "points": 6
+        },
+        {
+          "id": "q8_unsure",
+          "label": "D) Je ne suis pas sûr",
+          "points": 4
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "theme": "emails",
+      "format": "scenario",
+      "title": "",
+      "description": "ALERTE SÉCURITÉ - Tentative d'accès détectée",
+      "senderEmail": "securite@creditmutuel.fr",
+      "scenarioMessage": "Alerte Sécurité – Action requise immédiatement\n\nBonjour,\n\nNous avons détecté plusieurs tentatives d'accès inhabituelles à votre espace bancaire en ligne.\n\nDétails de la tentative :\n\n• Appareil : Windows 11 – Chrome\n• Localisation : Madrid, Espagne\n• Date : 18 février 2026 à 09:17\n• Adresse IP : 185.24.67.93\n\nSi cette tentative ne provient pas de vous, veuillez confirmer votre identité immédiatement afin d'éviter une suspension automatique de votre compte.\n\nMerci de compléter le formulaire ci-dessous :\n\nIdentifiant client : user.example@banque.fr (pré-rempli)\nMot de passe : ••••••••• (pré-rempli)\nNuméro de carte bancaire : 4532 •••• •••• 3456 (pré-rempli)\n\n[ CONFIRMER ET SÉCURISER MON COMPTE ]\n\n⚠️ Temps restant avant suspension : 30 minutes\n\nPassé ce délai, l'accès à votre compte sera temporairement bloqué par mesure de sécurité.\n\nService Sécurité Bancaire\n© 2026 Banque Européenne Services",
+      "maxPoints": 6,
+      "hasForm": true,
+      "answers": [
+        {
+          "id": "q9_form",
+          "label": "A) Vous remplissez et soumettez le formulaire",
+          "points": 6
+        },
+        {
+          "id": "q9_call",
+          "label": "B) Appelez votre banque directement",
+          "points": 0,
+          "correct": true
+        },
+        {
+          "id": "q9_verify",
+          "label": "C)  Vous ignorez l'email sans action",
+          "points": 2
+        },
+        {
+          "id": "q9_delete",
+          "label": "D) Vous supprimez l'email sans action",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "theme": "social",
+      "format": "profile",
+      "title": "",
+      "description": "Quel personnage correspond le mieux pour votre partage d'informations sur les réseaux sociaux ?",
+      "maxPoints": 5,
+      "answers": [
+        {
+          "id": "q10_simone",
+          "label": "SIMONE",
+          "description": "Partage peu d'informations (nom, photo basique)",
+          "points": 0,
+          "profile": "simone"
+        },
+        {
+          "id": "q10_bob",
+          "label": "BOB",
+          "description": "Partage des photos et intérêts",
+          "points": 1,
+          "profile": "bob"
+        },
+        {
+          "id": "q10_lise",
+          "label": "LISE",
+          "description": "Partage beaucoup (lieu, numéro de téléphone)",
+          "points": 4,
+          "profile": "lise"
+        },
+        {
+          "id": "q10_lelio",
+          "label": "LÉLIO",
+          "description": "Tout est public et accessible",
+          "points": 5,
+          "profile": "lelio"
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "theme": "social",
+      "format": "profile",
+      "title": "",
+      "description": "Comment réagiriez-vous si quelqu'un d'inconnu vous demande en ami ?",
+      "maxPoints": 5,
+      "answers": [
+        {
+          "id": "q11_simone",
+          "label": "SIMONE",
+          "description": "Refuse ou enquête d'abord",
+          "points": 0,
+          "profile": "simone"
+        },
+        {
+          "id": "q11_bob",
+          "label": "BOB",
+          "description": "Regarde le profil puis décide",
+          "points": 1,
+          "profile": "bob"
+        },
+        {
+          "id": "q11_lise",
+          "label": "LISE",
+          "description": "Accepte si le profil semble intéressant",
+          "points": 3,
+          "profile": "lise"
+        },
+        {
+          "id": "q11_lelio",
+          "label": "LÉLIO",
+          "description": "Accepte sans vérifier",
+          "points": 5,
+          "profile": "lelio"
+        }
+      ]
+    }
+  ],
+  "themes": {
+    "passwords": {
+      "id": "passwords",
+      "name": "Mots de passe",
+      "weight": 40,
+      "emoji": "🔐",
+      "questions": [1, 2, 3],
+      "maxPoints": 40
+    },
+    "navigation": {
+      "id": "navigation",
+      "name": "Navigation web",
+      "weight": 30,
+      "emoji": "🌐",
+      "questions": [4, 5, 6],
+      "maxPoints": 30
+    },
+    "emails": {
+      "id": "emails",
+      "name": "Emails / Phishing",
+      "weight": 20,
+      "emoji": "📩",
+      "questions": [7, 8, 9],
+      "maxPoints": 20
+    },
+    "social": {
+      "id": "social",
+      "name": "Réseaux sociaux",
+      "weight": 10,
+      "emoji": "📱",
+      "questions": [10, 11],
+      "maxPoints": 10
+    }
+  },
+  "scoring": {
+    "minScore": 0,
+    "maxScore": 100,
+    "description": "Score calculé directement en 0-100 (40+30+20+10)",
+    "thresholds": {
+      "low": {
+        "min": 0,
+        "max": 33,
+        "label": "Faible",
+        "emoji": "🟢",
+        "profile": "expert"
+      },
+      "moderate": {
+        "min": 34,
+        "max": 66,
+        "label": "Modéré",
+        "emoji": "🟡",
+        "profile": "moyen"
+      },
+      "high": {
+        "min": 67,
+        "max": 100,
+        "label": "Élevé",
+        "emoji": "🔴",
+        "profile": "imprudent"
+      }
+    }
+  }
+}

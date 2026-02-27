@@ -1,0 +1,45 @@
+services:
+  # Service PHP avec Apache
+  php-apache:
+    image: php:8.2-apache
+    container_name: cyber-mirror-php
+    ports:
+      - "8080:80"
+    volumes:
+      - ../public:/var/www/html
+      - ../src:/var/www/html/src
+      - ../config:/var/www/html/config
+    environment:
+      - PHP_VERSION=8.2
+    networks:
+      - cyber-network
+    depends_on:
+      - ollama
+
+  # Service Ollama (LLM local)
+  ollama:
+    image: ollama/ollama:latest
+    container_name: cyber-mirror-ollama
+    ports:
+      - "11434:11434"
+    volumes:
+      - ollama_data:/root/.ollama
+      - ./entrypoint.sh:/entrypoint.sh
+    environment:
+      - OLLAMA_HOST=0.0.0.0:11434
+    entrypoint: /bin/bash /entrypoint.sh
+    networks:
+      - cyber-network
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:11434/api/tags"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+
+networks:
+  cyber-network:
+    driver: bridge
+
+volumes:
+  ollama_data:
+    driver: local

@@ -1,0 +1,49 @@
+# Environnement
+.env
+.env.local
+*.log
+
+# PHP
+vendor/
+composer.lock
+
+# Node/NPM (si utilisé)
+node_modules/
+npm-debug.log
+
+# Docker
+.dockerignore
+docker-compose.override.yml
+
+# IDE
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Cache
+.cache/
+temp/
+tmp/
+
+# Build artifacts
+build/
+dist/
+
+# Session files
+session/
+uploads/
+
+# Tests
+test-results/
+coverage/
+
+# LLM Models (gros fichiers)
+models/
+ollama_data/

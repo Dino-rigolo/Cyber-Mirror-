@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cyber Mirror - Profil de Risque</title>
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+    <div class="app-container">
+        <!-- Phase 0: Home -->
+        <div id="home-phase" class="phase active">
+            <div class="home-wrapper">
+                <div class="home-content">
+                    <h1>Cyber Mirror</h1>
+                    <p class="home-subtitle">Analyse de votre profil de cybersécurité</p>
+                    
+                    <div class="home-box">
+                        <h2>Qu'est-ce que Cyber Mirror ?</h2>
+                        <p>Cyber Mirror est un questionnaire interactif conçu pour évaluer votre compréhension et vos pratiques en matière de cybersécurité.</p>
+                        <p>À travers 11 questions portant sur : les Mots de passe, la Navigation, le Phishing et les Réseaux sociaux.</p>
+                        <p>Découvrez votre score de cybersécurité et recevez un profil personnalisé avec des recommandations.</p>
+                    </div>
+                    
+                    <button id="start-btn" class="btn btn-primary btn-large">Commencer le questionnaire</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Phase 1: Questionnaire -->
+        <div id="questionnaire-phase" class="phase">
+            <div class="q-wrapper">
+                <div class="q-header">
+                    <h1>Cyber Mirror</h1>
+                    <div class="progress-container">
+                        <div class="progress-bar">
+                            <div id="progress-bar" class="progress-fill"></div>
+                        </div>
+                        <span id="progress-text"> 1 / 11</span>
+                    </div>
+                </div>
+
+                <div class="q-main">
+                    <div id="character-container" class="character-zone"></div>
+                    
+                    <div class="question-zone">
+                        <div id="question-container" class="question-card"></div>
+                    </div>
+                </div>
+
+                <div class="q-footer">
+                    <button id="validate-btn" class="btn btn-success" disabled> Valider</button>
+                    <button id="submit-btn" class="btn btn-success" style="display:none;"> Résultats</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Phase 2: Results -->
+        <div id="results-phase" class="phase" style="display:none;">
+            <div class="results-wrapper">
+                <!-- Header avec profil -->
+                <div class="results-header">
+                    <div class="header-top">
+                        <h1>Votre Profil</h1>
+                        <p class="subtitle">Analyse de votre cybersécurité</p>
+                    </div>
+                </div>
+
+                <!-- Contenu principal -->
+                <div class="results-grid">
+                    <!-- Colonne 1: Score + Avatar -->
+                    <div class="results-column-left">
+                        <!-- Score principal -->
+                        <div class="score-card">
+                            <div id="global-score" class="score-display">
+                                <div class="score-number">-</div>
+                                <div class="score-max">/100</div>
+                            </div>
+                            <div class="score-label" id="score-label">Score</div>
+                        </div>
+
+                        <!-- Profil Badge -->
+                        <div id="profile-badge" class="profile-badge">
+                            <div class="badge-text">
+                                <h4 id="profile-name">Profil</h4>
+                                <p id="profile-description">Analyse...</p>
+                            </div>
+                        </div>
+
+                        <!-- Légende du Radar -->
+                        <div class="radar-legend">
+                            <h4>Légende</h4>
+                            <div class="legend-item">
+                                <div class="legend-color" style="background-color: #2D4F48;"></div>
+                                <span>Faible</span>
+                            </div>
+                            <div class="legend-item">
+                                <div class="legend-color" style="background-color: #FFA500;"></div>
+                                <span>Moyen</span>
+                            </div>
+                            <div class="legend-item">
+                                <div class="legend-color" style="background-color: #e52a1d;"></div>
+                                <span>Élevé</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Colonne 2: Radar (centre) -->
+                    <div class="results-column-center">
+                        <div class="card radar-card">
+                            <h2>Profil de Risque</h2>
+                            <canvas id="radar-canvas" width="400" height="400"></canvas>
+                        </div>
+                    </div>
+
+                    <!-- Colonne 3: Domaines (droite) -->
+                    <div class="results-column-right">
+                        <div class="card themes-card">
+                            <h2>Vos Domaines</h2>
+                            <div id="theme-scores" class="themes-list"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Analyse LLM (pleine largeur) -->
+                <div class="results-analysis">
+                    <div class="card llm-card">
+                        <h2>Coach Cyber - Analyse</h2>
+                        <div id="llm-synthesis" class="llm-content"></div>
+                    </div>
+                </div>
+
+                <!-- Footer -->
+                <div class="results-footer">
+                    <button id="restart-btn" class="btn btn-outline">
+                        <span>↻</span> Recommencer
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="/js/character-animator.js"></script>
+    <script src="/js/radar.js"></script>
+    <script src="/js/api.js"></script>
+    <script src="/js/script.js"></script>
+</body>
+</html>
