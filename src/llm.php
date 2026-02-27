@@ -290,7 +290,7 @@ function generateTemplateSynthesis($themeScores, $topRisks, $riskLevel) {
         }
     }
     
-    $synthesis .= "\n\nBonne chance! 🛡️";
+    $synthesis .= "\n\nBonne chance!";
     
     // Convert newlines to HTML line breaks for proper display
     return nl2br(htmlspecialchars($synthesis, ENT_QUOTES, 'UTF-8'));
