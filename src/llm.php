@@ -134,7 +134,7 @@ Ton rôle est d'EXPLIQUER **pourquoi** c'est un risque, **comment** ça peut êt
 **INSTRUCTIONS STRICTES DE FORMATAGE:**
 - CHAQUE PRIORITÉ doit être séparée par une ligne vide
 - Entre **Pourquoi**, **Danger réel**, et **Protéger**, utilise une nouvelle ligne
-- Termine TOUJOURS par "Bonne chance! 🛡️"
+- Termine TOUJOURS par "Bonne chance! "
 - Ne mets PAS de tirets ou puces - explique simplement
 
 **STRUCTURES REQUISES POUR CHAQUE PRIORITÉ:**
@@ -156,7 +156,7 @@ $risksSection
 
 **FORMAT RÉPONSE EXACT:**
 
-Coucou! 👋 Analysons votre profil de risque...
+Analysons votre profil de risque...
 
 PRIORITÉ 1 - [THÈME TOP 1] ([POURCENTAGE]% de risque)
 **Pourquoi c'est risqué :** [Explication simple du mécanisme d'attaque]
@@ -181,7 +181,7 @@ PRIORITÉ 4 - [THÈME TOP 4] ([POURCENTAGE]% de risque) (SI IL Y A 4 THÈMES)
 ✅ BON POINT - [THÈME AVEC MEILLEUR SCORE]
 [Encouragement court et motivant]
 
-Bonne chance! 🛡️
+Bonne chance! 
 
 **RÈGLES ABSOLUES (NON-NÉGOCIABLES):**
 - Ne change JAMAIS les scores fournis
@@ -190,6 +190,35 @@ Bonne chance! 🛡️
 - Utilise des exemples concrets et simples (pas de jargon technique compliqué)
 - Adapte le ton : bienveillant mais honnête selon le risque
 PROMPT;
+}
+
+/**
+ * Generate adaptive summary based on risk profile
+ */
+function generateAdaptiveSummary($totalScore, $topRisks, $riskLevel) {
+    if ($totalScore <= 33) {
+        // Expert profile
+        return "RÉSUMÉ - PROFIL EXPERT CONFIRMÉ\n" .
+               "Vous maîtrisez parfaitement la cybersécurité. Toutes les zones sont au vert. " .
+               "C'est un excellent résultat qui montre que vous avez intégré les bonnes pratiques. " .
+               "Montrez l'exemple autour de vous!";
+    } elseif ($totalScore <= 66) {
+        // Moyen profile
+        $focus1 = isset($topRisks[0]) ? strtolower($topRisks[0]['theme']) : "mots de passe";
+        $focus2 = isset($topRisks[1]) ? strtolower($topRisks[1]['theme']) : "navigation";
+        
+        return "RÉSUMÉ - PROFIL EN PROGRESSION\n" .
+               "Vous progressez bien dans votre apprentissage. Focalisez-vous sur les deux zones les plus importantes: " .
+               ucfirst($focus1) . " et " . ucfirst($focus2) . ". " .
+               "Petit à petit, vous renforcerez votre sécurité globale!";
+    } else {
+        // Imprudent profile - critical
+        return "RÉSUMÉ - ACTION URGENTE REQUISE\n" .
+               "Vous êtes actuellement EXTRÊMEMENT vulnérable. " .
+               "VOUS DEVEZ AGIR AUJOURD'HUI, PAS DEMAIN! Commencez par le gestionnaire de mots de passe (Bitwarden) " .
+               "et activez 2FA sur votre email - ce sont vos priorités absolues. " .
+               "Suivez le plan d'action ci-dessus pour sécuriser vos comptes rapidement.";
+    }
 }
 
 /**
@@ -290,7 +319,11 @@ function generateTemplateSynthesis($themeScores, $topRisks, $riskLevel) {
         }
     }
     
-    $synthesis .= "\n\nBonne chance!";
+    // Add adaptive summary based on risk level
+    $synthesis .= "\n\n";
+    $synthesis .= generateAdaptiveSummary($total, $topRisks, $riskLevel);
+    
+    $synthesis .= "\n\nBonne chance dans votre apprentissage!";
     
     // Convert newlines to HTML line breaks for proper display
     return nl2br(htmlspecialchars($synthesis, ENT_QUOTES, 'UTF-8'));
